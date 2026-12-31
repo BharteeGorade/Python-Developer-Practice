@@ -9,3 +9,7 @@ class Employee:
 
 emp = Employee("Bhartee",2000)
 emp.display()
+
+# Add a new employee information method
+def get_employee_info(self):
+    return f"Employee: {self.name}, Salary: {self.salary}"
